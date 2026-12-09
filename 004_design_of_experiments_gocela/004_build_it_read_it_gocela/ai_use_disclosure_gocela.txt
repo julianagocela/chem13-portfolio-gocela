@@ -1,0 +1,3 @@
+AI Use Disclosure Statement
+
+AI tools were used to assist in improving the construction, clarity, and organization of the reports. They were also used to explain statistical concepts encountered during the activity, such as predicted R², ANOVA, and diagnostic results, and to help refine the wording and interpretation of the findings. DOE Workbench was used to build and analyze the experimental designs as required by the activity, while a calculator and spreadsheet were used to check hand calculations. All data entries, analyses, interpretations, and final outputs were reviewed and verified by the student.
